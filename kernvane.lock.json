@@ -14,7 +14,10 @@
   },
   "build": {
     "version": "0.33.0",
-    "python": ["3.11", "3.12"],
+    "python": [
+      "3.11",
+      "3.12"
+    ],
     "default_provider": "precompiled",
     "runtimes": [
       {
@@ -26,6 +29,11 @@
         "id": "metax3.10.2.6-torch2.10",
         "status": "dev",
         "torch": "2.10.0+metax3.10.2.6"
+      },
+      {
+        "id": "metax3.10.1.2-torch2.10",
+        "status": "dev",
+        "torch": "2.10.0+metax3.10.1.2"
       }
     ]
   }
